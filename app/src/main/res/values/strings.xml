@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">KakaoAuto</string>
+    <string name="accessibility_label">KakaoAuto - Hỗ trợ tự động đăng nhóm</string>
+    <string name="accessibility_description">Cho phép KakaoAuto bấm biểu tượng Friends, tìm nhóm, dán nội dung và gửi hình ảnh trong KakaoTalk theo lịch hẹn.</string>
+</resources>
